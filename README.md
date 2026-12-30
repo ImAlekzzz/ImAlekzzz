@@ -2,7 +2,9 @@
 I'm Alex, a student coding in his free time, I mainly code in [Python](https://python.org) and [HTML](https://html.spec.whatwg.org), want to learn [Rust](https://rust-lang.org), forced to learn C.
 
 ## Currently Working On
-- python script that puts lrc lyrics in files
+- updating swifty with the changes implemented in swiftify
+- hyprland dotfiles
+- school project
 
 ## Currently Learning
 - Python
